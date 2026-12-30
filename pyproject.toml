@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bmw-vin-decoder"
+version = "0.1.0"
+description = "Zero-dependency BMW, MINI, Rolls-Royce, and BMW Motorrad 17-character VIN decoder (ISO 3779, WMI, plants, Typschlüssel models, and factory S-codes)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Anton Timashev", email = "timconcern@ya.ru" },
+]
+keywords = [
+  "bmw",
+  "vin",
+  "vin-decoder",
+  "mini",
+  "rolls-royce",
+  "bmw-motorrad",
+  "bmw-air",
+  "iso-3779",
+  "automotive",
+  "s-codes",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Utilities",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://airbmw.ru"
+Documentation = "https://airbmw.ru/api"
+"Online VIN Decoder" = "https://airbmw.ru/rasshifrovka-vin-bmw"
+"BMW S-Codes Directory" = "https://airbmw.ru/kody-opcij-bmw"
+"Reference Data" = "https://github.com/AntonioTimas/bmw-vin-reference"
+
+[project.scripts]
+bmw-vin = "bmw_vin_decoder.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bmw_vin_decoder"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
