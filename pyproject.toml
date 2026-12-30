@@ -43,6 +43,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://airbmw.ru"
 Documentation = "https://airbmw.ru/api"
+Repository = "https://github.com/AntonioTimas/bmw-vin-decoder"
 "Online VIN Decoder" = "https://airbmw.ru/rasshifrovka-vin-bmw"
 "BMW S-Codes Directory" = "https://airbmw.ru/kody-opcij-bmw"
 "Reference Data" = "https://github.com/AntonioTimas/bmw-vin-reference"
